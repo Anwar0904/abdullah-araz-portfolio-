@@ -9,7 +9,15 @@ An original navy, gold and ivory static portfolio. No database, paid services, G
 3. Open http://localhost:3000 . Press Ctrl+C to stop.
 4. Run `npm test` to validate local links and asset references.
 
-## Free deployment — GitHub Pages
+## Free deployment
+
+### Vercel
+
+Import this folder as a new Vercel project. The included `vercel.json` configures
+`npm run build` and serves the generated `dist/` directory. No environment
+variables or framework settings are required.
+
+### GitHub Pages
 
 Create your own public repository (for a user site, name it `<username>.github.io`). Upload the **contents** of this folder, preserving `assets/` and `.nojekyll`. In Settings → Pages select Deploy from a branch → main → / (root), then Save. The site uses relative paths and also works in a repository subdirectory. You may use the free subdomain provided by GitHub. This is a personal academic portfolio, not an e-commerce site. Cloudflare Pages or Vercel static hosting are alternatives; no framework or build command is necessary. Hosting plans and limits can change.
 
