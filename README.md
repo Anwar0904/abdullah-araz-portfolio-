@@ -13,8 +13,9 @@ An original navy, gold and ivory static portfolio. No database, paid services, G
 
 ### Vercel
 
-Import this folder as a new Vercel project. The included `vercel.json` configures
-`npm run build` and serves the generated `dist/` directory. No environment
+Import this repository root as a Vercel project. The included `vercel.json`
+selects Vercel's static “Other” preset and serves the tracked HTML pages and
+`assets/` directly from the repository root. No build step, environment
 variables or framework settings are required.
 
 ### GitHub Pages
