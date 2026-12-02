@@ -32,7 +32,7 @@ Create your own public repository (for a user site, name it `<username>.github.i
 - `contact.html`: mailto-based contact form and public professional email.
 - `cv.html`: public CV; `assets/Abdullah-Public-CV.pdf`: downloadable public summary. When editing the CV, replace the PDF using the Print CV button and Save as PDF.
 - `assets/style.css`: design tokens at top; `assets/site.js`: navigation, filters, contact and print.
-- `assets/portrait.webp`: portrait extracted from the supplied CV; replace with a higher-resolution approved image if available.
+- `assets/portrait.png`: current homepage and CV portrait.
 
 ## Before publishing
 
