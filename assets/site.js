@@ -29,3 +29,16 @@ if(form)form.addEventListener('submit',e=>{
   window.location.href=`mailto:${address}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
 const print=document.querySelector('#print-cv'); if(print)print.addEventListener('click',()=>window.print());
+const projectFilters=[...document.querySelectorAll('[data-project-filter]')];
+const projectCards=[...document.querySelectorAll('[data-project-category]')];
+projectFilters.forEach(button=>button.addEventListener('click',()=>{
+  const filter=button.dataset.projectFilter;
+  let count=0;
+  projectFilters.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+  projectCards.forEach(card=>{
+    card.hidden=filter!=='all'&&card.dataset.projectCategory!==filter;
+    if(!card.hidden)count++;
+  });
+  const result=document.querySelector('#project-filter-result');
+  if(result)result.textContent=`${count} ${count===1?'project':'projects'}`;
+}));
